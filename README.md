@@ -4,6 +4,8 @@
 
 A Soweto-inspired car wash and detailing website concept. It explores how a small neighbourhood business could present its services clearly and let customers plan a visit without guessing what they'll pay.
 
+**[View the live website](https://the-wash-yard.vercel.app)**
+
 ![The Wash Yard homepage](screenshots/01-homepage.webp)
 
 ## The idea
@@ -12,7 +14,9 @@ A quick wash shouldn't feel complicated. The experience starts with a clear wash
 
 ## Try the experience
 
-**Live public demo:** Vercel deployment pending. In the meantime, the screenshots below show the working interface.
+**Live public demo:** [the-wash-yard.vercel.app](https://the-wash-yard.vercel.app)
+
+Hosted on Vercel. Explore the wash menu and generate your own illustrative visit estimate.
 
 ### Wash menu
 
